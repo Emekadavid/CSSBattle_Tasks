@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=CSSBattle%20Daily%20Log&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Daily%20Target%20Solutions%20%26%20First-Principles%20CSS%20Growth&descAlignY=58&descSize=16" width="100%" alt="CSSBattle Daily Log Banner" />
+<img src="assets/cssbattle-banner.svg" width="100%" alt="CSSBattle Daily Log — Daily Target Solutions and First-Principles CSS Growth" />
 
 <br />
 
