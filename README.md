@@ -1,0 +1,63 @@
+<div align="center">
+
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=CSSBattle%20Daily%20Log&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Daily%20Target%20Solutions%20%26%20First-Principles%20CSS%20Growth&descAlignY=58&descSize=16" width="100%" alt="CSSBattle Daily Log Banner" />
+
+<br />
+
+<!-- Colorful Badges -->
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSSBattle](https://img.shields.io/badge/CSSBattle-Daily_Targets-FF6F00?style=for-the-badge)
+![Skill Growth](https://img.shields.io/badge/Skill_Growth-Zero_to_Hero-00BFA5?style=for-the-badge)
+![Workflow](https://img.shields.io/badge/Approach-Readable_%26_Golfed-8E24AA?style=for-the-badge)
+
+<p align="center">
+  <strong>Every daily CSSBattle target is a compact visual lab—documenting how I break down shapes, apply modern CSS, and level up my styling craft.</strong>
+</p>
+
+[How I Solve](#-how-each-target-is-built) •
+[Daily Log](#-daily-target-log) •
+[Skill Progression](#-css-skill-progression) •
+[Folder Layout](#-repository-structure) •
+[Lessons Learned](#-key-css-takeaways)
+
+</div>
+
+---
+
+## 🎯 About This Repository
+
+This repository is a daily record of my **CSSBattle** targets and how my CSS skills evolve alongside them. Instead of treating CSSBattle purely as blind character golfing, each entry captures:
+
+1. **Readable First-Principles Solution:** Clean, semantic or minimal markup and structured CSS that clearly shows *how* the visual geometry works.
+2. **Golfed / Compact Version:** Tighter selectors, shorthand gradients, `box-shadow` tricks, or bare tags where appropriate.
+3. **Skill Reflection:** Which CSS mechanics clicked, what tripped me up (stacking, alignment, clipping, gradients), and how that carries over into real web layouts.
+
+---
+
+## 🧩 How Each Target Is Built
+
+- 🎨 **Layering & Gradients:** Using `linear-gradient`, `radial-gradient`, and `conic-gradient` backgrounds with explicit sizes and positions to draw multi-part geometry cleanly.
+- 📐 **Box Model & Positioning:** Combining `position: relative` / `absolute`, `inset`, `border-radius` (including asymmetric radii), and `transform` for exact alignment.
+- ✂️ **Masking & Shadows:** Using `clip-path`, `overflow: hidden`, pseudo-elements (`::before`, `::after`), and multi-offset `box-shadow` rules to avoid bloated HTML.
+- 📈 **Iterative Skill Transfer:** Taking tricks discovered on tiny 400×300 battle canvases and applying real-world lessons—cascade control, layout precision, and visual debugging—to broader CSS projects.
+
+---
+
+## 📅 Daily Target Log
+
+| Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Status |
+| :--- | :--- | :--- | :---: |
+| [**Dec 11 — Daily Target**](Dec.-11-2026.html) | Selecting HTML elements, background property, Using margins for centering elements horizontally and doing overlaps, aspect ratio, using calc() for rotation and using sibling-index | Visual breakdown + clean vs. compact solution | ✅ Logged |
+
+> Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
+
+---
+
+## 🚀 CSS Skill Progression
+
+| Stage | What I Focus On | How It Shows Up in My Solutions | Level |
+| :--- | :--- | :--- | :---: |
+| Beginner | Understanding the Box Model | The usage of sibling selectors and margins to center elements demonstrates understing of the Box Model | 1 
+---

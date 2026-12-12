@@ -1,0 +1,30 @@
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Dependencies & packages
+node_modules/
+vendor/
+venv/
+.venv/
+
+# Build & compiled output
+dist/
+build/
+out/
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
