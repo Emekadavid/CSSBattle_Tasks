@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p></p>
+    <p></p>
+<style>
+  & {
+    background: #1D2C3F;
+  }
+
+  p {
+    background: #E3516E;
+    
+    aspect-ratio: 1;
+    rotate: calc(sibling-index() * 45deg);
+  }
+  p:first-child {
+    margin: 180px auto 0px;
+    width: 120px;
+    height: 120px;
+  }
+  p + p {
+    background: #F5D6B4;
+    margin: -75px auto;
+    height: 20px;
+    width: 360px;
+    rotate: 180deg;
+  }
+
+  
+</style>
+</body>
+</html>
