@@ -51,6 +51,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | :--- | :--- | :--- | :---: |
 | [**Dec 11 — Daily Target**](2026/December/Dec.-11-2026.html) | Selecting HTML elements, background property, Using margins for centering elements horizontally and doing overlaps, aspect ratio, using calc() for rotation and using sibling-index | Visual breakdown + clean vs. compact solution | ✅ Logged. Unmarked |
 | [**Dec 12 — Daily Target**](2026/December/Dec.-12-2026.html) | Nested elements with parent squares and margin centering, color contrasts, spacing and positioning, and flexbox centering | Compact solution with color contrasts | ✅ Logged. 93.9% success |
+| [**Dec 13 — Daily Target**](2026/December/Dec.-13-2026.html) | Shape construction. Clipping. Rotation and transformation. Layering with Gradients. | Elliptical geometry and clipping. | ✅ Logged. 98.7% |
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -63,4 +64,5 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | :--- | :--- | :--- | :---: |
 | Beginner | Understanding the Box Model | The usage of sibling selectors and margins to center elements demonstrates understing of the Box Model | 1
 | Beginner | Understanding Flexbox centering | Alternate styling with use of pseudoclasses like :nth-of-type and :nth-child-of | 1 
+| Beginner | Clipping, layered gradients and iterative ellipse geometry | Ability to tune an ellipse into an eye shape, and using radial gradients to create the pupil and iris. | 1 
 ---
