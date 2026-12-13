@@ -49,7 +49,9 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 
 | Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Status |
 | :--- | :--- | :--- | :---: |
-| [**Dec 11 — Daily Target**](Dec.-11-2026.html) | Selecting HTML elements, background property, Using margins for centering elements horizontally and doing overlaps, aspect ratio, using calc() for rotation and using sibling-index | Visual breakdown + clean vs. compact solution | ✅ Logged |
+| [**Dec 11 — Daily Target**](Dec.-11-2026.html) | Selecting HTML elements, background property, Using margins for centering elements horizontally and doing overlaps, aspect ratio, using calc() for rotation and using sibling-index | Visual breakdown + clean vs. compact solution | ✅ Logged. Unmarked |
+| [**Dec 12 — Daily Target**](Dec.-12-2026.html) | Nested elements with parent squares and margin centering, color contrasts, spacing and positioning, and flexbox centering | Compact solution with color contrasts | ✅ Logged. 93.9% success |
+
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
 
@@ -59,5 +61,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 
 | Stage | What I Focus On | How It Shows Up in My Solutions | Level |
 | :--- | :--- | :--- | :---: |
-| Beginner | Understanding the Box Model | The usage of sibling selectors and margins to center elements demonstrates understing of the Box Model | 1 
+| Beginner | Understanding the Box Model | The usage of sibling selectors and margins to center elements demonstrates understing of the Box Model | 1
+| Beginner | Understanding Flexbox centering | Alternate styling with use of pseudoclasses like :nth-of-type and :nth-child-of | 1 
 ---

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="square"><div class="inner-square"></div></div>
+    <div class="square"><div class="inner-square"></div></div>
+    <div class="square"><div class="inner-square"></div></div>
+    <style>
+    body {
+        width: 400px;
+        height: 300px;
+        background: #7E6293;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .square {
+        display: flow-root;
+        width: 80px;
+        height: 92px;
+        background: #dd6b4d;
+        transform: translateY(-10px);
+    }
+    .square:nth-of-type(2) {
+        background: #EBE77E;
+    }
+    .inner-square {
+        width: 48px;
+        height: 48px;
+        margin: 22px auto;
+        background: #EBE77E;
+    }
+    .square:nth-of-type(2) > .inner-square {
+        background: #dd6b4d;
+    }
+    </style>  
+</body>
+</html>
