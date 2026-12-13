@@ -6,37 +6,56 @@
     <title>Document</title>
 </head>
 <body>
+    <h2 class="challenge-heading">December 12, 2026 CSSBattle Daily Target</h2>
+    <div class="squares"><div class="square"><div class="inner-square"></div></div>
     <div class="square"><div class="inner-square"></div></div>
-    <div class="square"><div class="inner-square"></div></div>
-    <div class="square"><div class="inner-square"></div></div>
+    <div class="square"><div class="inner-square"></div></div></div>
     <style>
-    body {
+    
+body {
         width: 400px;
         height: 300px;
         background: #7E6293;
         display: flex;
         justify-content: center;
         align-items: center;
+        margin: 0;
+        position: relative;
+        margin-inline: auto;
+    }
+.challenge-heading {
+        position: absolute;
+        top: 12px;
+        left: 0;
+        width: 100%;
+        margin:0;
+        text-align: center;
+        color: #FFFFFF;
+    }
+
+    .squares {
+        display: flex;
+        gap:0;
     }
     .square {
         display: flow-root;
         width: 80px;
         height: 92px;
-        background: #dd6b4d;
-        transform: translateY(-10px);
+        background: #DE817E;
+        transform: translateY(60px);
     }
     .square:nth-of-type(2) {
         background: #EBE77E;
     }
     .inner-square {
         width: 48px;
-        height: 48px;
-        margin: 22px auto;
+        height: 50px;
+        margin: 21px auto;
         background: #EBE77E;
     }
     .square:nth-of-type(2) > .inner-square {
-        background: #dd6b4d;
+        background: #DE817E;
     }
-    </style>  
+</style>
 </body>
 </html>
