@@ -53,6 +53,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 12 — Daily Target**](2026/December/Dec.-12-2026.html) | Nested elements with parent squares and margin centering, color contrasts, spacing and positioning, and flexbox centering | Compact solution with color contrasts | ✅ Logged. 93.9% success |
 | [**Dec 13 — Daily Target**](2026/December/Dec.-13-2026.html) | Shape construction. Clipping. Rotation and transformation. Layering with Gradients. | Elliptical geometry and clipping. | ✅ Logged. 98.7% |
 | [**Dec 14 — Daily Target**](2026/December/Dec.-14-2026.html) | Absolute positioning. Nesting and percentage insets. Circle clipping. Layering and shared rules. | Shape geometry and clipping. Percentage based positioning. | ✅ Logged. 100% |
+| [**Dec 15 — Daily Target**](2026/December/Dec.-15-2026.html) | Transformation with translation and rotation. Creating a polygon clip-path for transparency. Radial gradient transparency. Visual shapes <div></div> versus positional shapes <i></i>| Transparency. Clipping. Mirroring. Positioning. | ✅ Logged. 100% |
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
