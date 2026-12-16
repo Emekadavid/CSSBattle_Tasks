@@ -54,6 +54,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 13 — Daily Target**](2026/December/Dec.-13-2026.html) | Shape construction. Clipping. Rotation and transformation. Layering with Gradients. | Elliptical geometry and clipping. | ✅ Logged. 98.7% |
 | [**Dec 14 — Daily Target**](2026/December/Dec.-14-2026.html) | Absolute positioning. Nesting and percentage insets. Circle clipping. Layering and shared rules. | Shape geometry and clipping. Percentage based positioning. | ✅ Logged. 100% |
 | [**Dec 15 — Daily Target**](2026/December/Dec.-15-2026.html) | Transformation with translation and rotation. Creating a polygon clip-path for transparency. Radial gradient transparency. Visual shapes <div></div> versus positional shapes <i></i>| Transparency. Clipping. Mirroring. Positioning. | ✅ Logged. 100% |
+| [**Dec 16 — Daily Target**](2026/December/Dec.-16-2026.html) | Rotation along Y axis. Shared styling. Polygonal clip paths. Transformation through translation by absolute dimensions. | Positioning. Custom shapes. Translation. | ✅ Logged. 99.9% |
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -67,4 +68,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Understanding the Box Model | The usage of sibling selectors and margins to center elements demonstrates understing of the Box Model | 1
 | Beginner | Understanding Flexbox centering | Alternate styling with use of pseudoclasses like :nth-of-type and :nth-child-of | 1 
 | Beginner | Clipping, layered gradients and iterative ellipse geometry | Ability to tune an ellipse into an eye shape, and using radial gradients to create the pupil and iris. | 1 
+| Beginner | Creating custom shapes | The ability to use clip path and gradient radiants. | 1 
+
 ---

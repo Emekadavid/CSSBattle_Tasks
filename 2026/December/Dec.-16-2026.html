@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 16, 2026 CSSBattle Daily Target</title>
+    <style>
+/* The body is the canvas that the three drops are placed on. */
+body {
+    margin: 0; /* Remove the browser's default space around the page. */
+    width: 100%;
+    height: 100%;
+    background: #2F2F2F;
+    position: relative; /* Makes this the positioning area for the drops. */
+}
+
+/* Shared styling for all three drops. */
+.d {
+    position: absolute; /* Place each drop at exact coordinates on the canvas. */
+    top: 107px;
+    left: 30px;
+    width: 60px;
+    height: 73px;
+    background: #D9D9D9;
+    /*
+      clip-path hides the parts outside this polygon.
+      Each pair is an x/y percentage of the drop's width and height.
+      The many points trace the outline to approximate its curved edge.
+    */
+    clip-path: polygon(49.2% 0%,45.8% 3.4%,42.5% 6.2%,
+        39.2% 8.9%,35.8% 11.6%,32.5% 14.4%,29.2% 17.1%,
+        25.8% 19.9%,22.5% 22.6%,19.2% 25.3%,15.8% 28.1%,
+        12.5% 30.8%,10.8% 33.6%,7.5% 36.3%,5.8% 39%,
+        4.2% 41.8%,2.5% 44.5%,2.5% 47.3%,0.8% 50%,0.8% 52.7%,
+        0.8% 55.5%,0.8% 58.2%,0.8% 61%,0.8% 63.7%,0.8% 66.4%,
+        0.8% 69.2%,2.5% 71.9%,4.2% 74.7%,5.8% 77.4%,7.5% 80.1%,
+        9.2% 82.9%,12.5% 85.6%,15.8% 88.4%,19.2% 91.1%,24.2% 93.8%,
+        30.8% 96.6%,43.3% 99.3%,55% 99.3%,69.2% 96.6%,75.8% 93.8%,
+        80.8% 91.1%,84.2% 88.4%,87.5% 85.6%,89.2% 82.9%,92.5% 80.1%,
+        94.2% 77.4%,95.8% 74.7%,95.8% 71.9%,97.5% 69.2%,97.5% 66.4%,
+        99.2% 63.7%,99.2% 61%,99.2% 58.2%,99.2% 55.5%,99.2% 52.7%,
+        97.5% 50%,97.5% 47.3%,95.8% 44.5%,94.2% 41.8%,92.5% 39%,
+        90.8% 36.3%,89.2% 33.6%,85.8% 30.8%,82.5% 28.1%,79.2% 25.3%,
+        75.8% 22.6%,72.5% 19.9%,69.2% 17.1%,65.8% 14.4%,62.5% 11.6%,
+        59.2% 8.9%,55.8% 6.2%,52.5% 3.4%);
+}
+
+/* The second drop is lower and turned upside down. */
+.d:nth-child(2) {
+    top: 119.5px;
+    left: 169.5px;
+    rotate: 180deg;
+}
+
+/* Move the third drop to the right; it keeps the shared upright shape. */
+.d:nth-child(3) {
+    left: 310.3px;
+}
+</style>
+</head>
+<body>
+<div class="d"></div>
+<div class="d"></div>
+<div class="d"></div>    
+</body>
+</html>
