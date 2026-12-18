@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Right-Facing CSS Dome</title>
+  <style>
+    body{
+      position:relative;
+      background:#D62828}
+    .dome,.circle,.rect--center{
+      position:absolute;
+      background:#FDF0D5}
+    .dome,.circle{
+      height:50px}
+    .circle,.rect--center{
+      width:50px}
+    .dome{
+      width:70px;
+      top:56.5px;
+      left:157px;
+      border-radius:50% 50% 0 0/68% 68% 0 0}
+    .dome--mirror{
+      transform:translateY(120px) scaleX(-1) rotate(180deg)}
+    .circle{
+      top:117px;
+      left:217px;
+      border-radius:50% 50% 0 0;
+      transform:rotate(90deg)}
+    .circle--mirror{
+      transform:translateX(-100px) scaleX(-1) rotate(90deg)}
+    .rect--center{
+      height:70px;
+      left:167px;
+      top:107px}
+  </style>
+</head>
+<body>
+  <div class="dome"></div>
+<div class="dome dome--mirror"></div>
+<div class="circle"></div>
+<div class="circle circle--mirror"></div>
+<div class="rect--center"></div>
+</body>
+</html>

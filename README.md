@@ -56,6 +56,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 15 — Daily Target**](2026/December/Dec.-15-2026.html) | Transformation with translation and rotation. Creating a polygon clip-path for transparency. Radial gradient transparency. Visual shapes <div></div> versus positional shapes <i></i>| Transparency. Clipping. Mirroring. Positioning. | ✅ Logged |
 | [**Dec 16 — Daily Target**](2026/December/Dec.-16-2026.html) | Rotation along Y axis. Shared styling. Polygonal clip paths. Transformation through translation by absolute dimensions. | Positioning. Custom shapes. Translation. | ✅ Logged|
 | [**Dec 17 — Daily Target**](2026/December/Dec.-17-2026.html) |  Box shadows. Absolute and relative positioning.  | The primary skill learned here is using box shadows. | ✅ Logged|
+| [**Dec 18 — Daily Target**](2026/December/Dec.-18-2026.html) |  Creating hemispheres with Border Radius property. Translation and Rotation. Absolute versus Relative positioning.   | The primary skill learned here is creative use of Border Radius property. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
