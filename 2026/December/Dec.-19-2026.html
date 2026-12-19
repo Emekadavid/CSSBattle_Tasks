@@ -1,0 +1,84 @@
+<!doctype html>
+<style>
+/* The pale green is the page underneath the two cut-out shapes. */
+body{
+  background:#BCE48C
+}
+
+/* This one div is the big, medium-green outer square. */
+div{
+  /* These two numbers set the square's size. */
+  width:220px;
+  height:220px;
+
+  /* This is the color we see wherever the outer square is not cut away. */
+  background:#6E983A;
+
+  /* "Relative" lets us nudge the square without changing its layout space. */
+  position:relative;
+  left:82px;
+  top:31.5px;
+
+  /*
+   Think of the mask as a paper stencil. Black parts let the green square
+   show; transparent parts are holes that let the pale page show through.
+   This little recipe, --s, draws the three horizontal bands:
+   - clear space from the top to 40px;
+   - a 30px band from 40px to 70px;
+   - clear space until 95px, then another 30px band;
+   - clear space until 150px, then the last 30px band.
+   The repeated stop numbers make the band edges sharp, not blurry.
+  */
+  --s:linear-gradient(transparent 40px,#000 40px 70px,
+      transparent 70px 95px,#000 95px 125px,
+      transparent 125px 150px,#000 150px 180px,
+      transparent 180px);
+
+  /*
+   There are four mask pictures, listed from top to bottom:
+   1. A solid stencil covering the whole square.
+   2. A 140px square in the center. Removing it leaves an opening with
+      a 40px green margin on every side of the outer square.
+   3. The --s pattern, placed against the left edge in a 40px-wide strip.
+   4. The same pattern against the right edge.
+   The side strips join the center opening to make each horizontal band
+   look like one continuous cut from edge to edge.
+  */
+  mask:linear-gradient(#000 0 0),
+      linear-gradient(#000 0 0) center/140px 140px no-repeat,
+          var(--s) left/40px 100% no-repeat,
+          var(--s) right/40px 100% no-repeat;
+
+  /*
+   "Exclude" combines the stencil layers by canceling their solid parts.
+   The result keeps the outer square visible everywhere except the center
+   opening and the three horizontal bands.
+  */
+  mask-composite:exclude
+}
+
+/*
+ This is a second, smaller square made without adding another HTML element.
+ The browser creates it just before the outer div's contents.
+*/
+div:before{
+  /* It is an empty shape; it does not display text. */
+  content:"";
+
+  /* Anchor this shape to the outer square, 20px in from every edge. */
+  position:absolute;
+  inset:20px;
+
+  /* The dark green color fills that inset 180px square. */
+  background:#3A501E;
+
+  /*
+   Give the smaller square its own stencil: the first layer covers it,
+   while the centered 140px opening is canceled out. That leaves a
+   20px-wide dark green frame around a transparent middle.
+  */
+  mask:linear-gradient(#000 0 0),
+      linear-gradient(#000 0 0) center/140px 140px no-repeat;
+  mask-composite:exclude
+}
+</style><div></div>

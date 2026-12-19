@@ -57,6 +57,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 16 — Daily Target**](2026/December/Dec.-16-2026.html) | Rotation along Y axis. Shared styling. Polygonal clip paths. Transformation through translation by absolute dimensions. | Positioning. Custom shapes. Translation. | ✅ Logged|
 | [**Dec 17 — Daily Target**](2026/December/Dec.-17-2026.html) |  Box shadows. Absolute and relative positioning.  | The primary skill learned here is using box shadows. | ✅ Logged|
 | [**Dec 18 — Daily Target**](2026/December/Dec.-18-2026.html) |  Creating hemispheres with Border Radius property. Translation and Rotation. Absolute versus Relative positioning.   | The primary skill learned here is creative use of Border Radius property. | ✅ Logged|
+| [**Dec 19 — Daily Target**](2026/December/Dec.-19-2026.html) |  Cutting out invisible regions using masking with linear gradients. Positioning children within relative parents. Using patterns or recipes. The CSS pseudoelement.   | The primary skill learned here is masking and using patterns. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -72,5 +73,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Clipping, layered gradients and iterative ellipse geometry | Ability to tune an ellipse into an eye shape, and using radial gradients to create the pupil and iris. | 1 
 | Beginner | Creating custom shapes | The ability to use clip path and gradient radiants. | 1 
 | Beginner | Creating mirrors of a shape | The ability of using a box shadow to create a translated copy of a defined shape. | 1 
+| Beginner | Masking. | Masking or cutting invisible regions in a shape. Opposite to clipping. | 1 
 
 ---
