@@ -58,6 +58,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 17 — Daily Target**](2026/December/Dec.-17-2026.html) |  Box shadows. Absolute and relative positioning.  | The primary skill learned here is using box shadows. | ✅ Logged|
 | [**Dec 18 — Daily Target**](2026/December/Dec.-18-2026.html) |  Creating hemispheres with Border Radius property. Translation and Rotation. Absolute versus Relative positioning.   | The primary skill learned here is creative use of Border Radius property. | ✅ Logged|
 | [**Dec 19 — Daily Target**](2026/December/Dec.-19-2026.html) |  Cutting out invisible regions using masking with linear gradients. Positioning children within relative parents. Using patterns or recipes. The CSS pseudoelement.   | The primary skill learned here is masking and using patterns. | ✅ Logged|
+| [**Dec 20 — Daily Target**](2026/December/Dec.-20-2026.html) |  Creative us of border-radius for curved edges and circular shapes. Polygonal clip path shapes.  | Circular shapes and edges. Clip paths. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Document</title>
+<style>
+body{
+  margin:0;
+  background:#E9D8A6
+}
+.rect,.round,.keyhole{
+  position:absolute
+}
+.rect{
+  inset:50px auto auto 120px;
+  width:160px;
+  height:200px;
+  background:#CA6702;
+  border-radius:19px
+}
+.round,.keyhole{
+  left:50px;
+  width:60px;
+  background:#001219
+}
+.round{
+  top:40px;
+  height:60px;
+  border-radius:50%;
+}
+.keyhole{
+  top:89px;
+  height:81px;
+  clip-path:polygon(20% 0,80% 0,100% 100%,0 100%);
+}
+</style>
+</head>
+<body>
+<i class=rect><i class=round></i><i class=keyhole></i></i>
+</body>
+</html>
