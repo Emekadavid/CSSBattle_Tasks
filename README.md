@@ -60,6 +60,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 19 — Daily Target**](2026/December/Dec.-19-2026.html) |  Cutting out invisible regions using masking with linear gradients. Positioning children within relative parents. Using patterns or recipes. The CSS pseudoelement.   | The primary skill learned here is masking and using patterns. | ✅ Logged|
 | [**Dec 20 — Daily Target**](2026/December/Dec.-20-2026.html) |  Creative us of border-radius for curved edges and circular shapes. Polygonal clip path shapes.  | Circular shapes and edges. Clip paths. | ✅ Logged|
 | [**Dec 21 — Daily Target**](2026/December/Dec.-21-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also, simultaneous polygonal clipping.  | Pseudoelements and simultaneous polygons as clipped regions. | ✅ Logged|
+| [**Dec 22 — Daily Target**](2026/December/Dec.-22-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also using inset for path clipping.  | Pseudoelements and  clipped regions. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -77,5 +78,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Creating mirrors of a shape | The ability of using a box shadow to create a translated copy of a defined shape. | 1 
 | Beginner | Masking. | Masking or cutting invisible regions in a shape. Opposite to clipping. | 1 
 | Beginner | Pseudoelements | ::before and ::after pseudoelements | 1 
+| Beginner | Box Shadows and Clipping. | ::before and ::after pseudoelements and inset clip paths| 1 
 
 ---
