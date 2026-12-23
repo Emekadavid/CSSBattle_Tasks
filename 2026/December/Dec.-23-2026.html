@@ -1,0 +1,25 @@
+<div class="first"></div><div class="second"></div><div class="third"></div>
+<style>
+  body { margin: 0; background: #E38F66; }
+  div {
+    position: absolute;
+    top: 100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #FFF;
+  }
+  .first { left: 90px; }
+  .second { left: 150px; background: #E38F66; }
+  .third { left: 210px; }
+  .third::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: -30px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2F2F2F;
+  }
+</style>
