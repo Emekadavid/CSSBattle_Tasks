@@ -62,6 +62,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 21 — Daily Target**](2026/December/Dec.-21-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also, simultaneous polygonal clipping.  | Pseudoelements and simultaneous polygons as clipped regions. | ✅ Logged|
 | [**Dec 22 — Daily Target**](2026/December/Dec.-22-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also using inset for path clipping.  | Pseudoelements and  clipped regions. | ✅ Logged|
 | [**Dec 23 — Daily Target**](2026/December/Dec.-23-2026.html) |  Use of Pseudoelements. Absolute positioning.| Pseudoelements and  positioning. | ✅ Logged|
+| [**Dec 24 — Daily Target**](2026/December/Dec.-24-2026.html) |  Use of Rotation and Box Shadows. | Positive and negative angles rotation | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -81,5 +82,5 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Pseudoelements | ::before and ::after pseudoelements | 1 
 | Beginner | Box Shadows and Clipping. | ::before and ::after pseudoelements and inset clip paths| 1 
 | Beginner | Positioning: Relative, absolute and static | Box positioning vis-a-vis other boxes. | 1 
-
+| Beginner | Rotation | Positive and Negative angle rotation | 1 
 ---
