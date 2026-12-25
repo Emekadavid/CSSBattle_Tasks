@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eight-Piece Circle</title>
+<style>
+  body {
+    margin:0;
+    position: relative;
+  }
+  .circle {
+    position: absolute;
+      width: 220px;
+      left: 90px;
+      top: 40px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: conic-gradient(
+        #2B3A67 0deg 45deg,
+        #E94F37 45deg 90deg,
+        #2B3A67 90deg 135deg,
+        #E94F37 135deg 180deg,
+        #2B3A67 180deg 225deg,
+        #E94F37 225deg 270deg,
+        #2B3A67 270deg 315deg,
+        #E94F37 315deg 360deg
+      );
+    }
+  .circle::before {
+    content: "";
+    background: #DCE8E4;
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+  }
+  .circle::after {
+    content: "";
+    background: #2B3A67;
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;    
+  }
+</style>
+
+</head>
+<body>
+  <div class="circle" role="img" aria-label="Circle divided into eight alternating blue and yellow slices"></div>
+</body>
+</html>
