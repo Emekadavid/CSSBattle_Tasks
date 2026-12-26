@@ -64,7 +64,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 23 — Daily Target**](2026/December/Dec.-23-2026.html) |  Use of Pseudoelements. Absolute positioning.| Pseudoelements and  positioning. | ✅ Logged|
 | [**Dec 24 — Daily Target**](2026/December/Dec.-24-2026.html) |  Use of Rotation and Box Shadows. | Positive and negative angles rotation | ✅ Logged|
 | [**Dec 25 — Daily Target**](2026/December/Dec.-25-2026.html) |  Aspect Ratio. Conic Gradient as background.  | Circles and Conic gradients. | ✅ Logged|
-
+| [**Dec 26 — Daily Target**](2026/December/Dec.-26-2026.html) |  Mirroring via Box Shadow. Rotation. Shared properties. Pseudoelements. | Box shadow and shared properties. | ✅ Logged|
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
 

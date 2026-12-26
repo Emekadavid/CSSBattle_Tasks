@@ -1,0 +1,51 @@
+<div class="right"></div>
+<div class="left"></div>
+<div class="center"></div>
+<style>
+    body {
+        position: relative;
+        margin: 0;
+        width: 400px;
+        height: 300px;
+    }
+  div, ::before {
+    position: absolute;
+    width: 130px;
+    height: 28px;
+  }
+  ::before {
+    left: -51px;
+  }
+  .right {
+    left: 110px;
+    top: 60px;
+    background: #1D3557;
+  }
+  .right::before {
+    content: ""; 
+    top: 51px;
+    rotate: 90deg;
+    background: inherit;
+  }
+  .left {
+    background: #E63976;
+    rotate: 180deg;
+    left: 160px;
+    top: 212px;
+  }
+  .left::before {
+    content: "";
+    background: inherit;
+    rotate: 90deg;
+    top: 51px;
+  }
+  .center {
+    /*left: 165px;*/
+    background: #1D3557;
+    width: 70px;
+    height: 70px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+</style>
