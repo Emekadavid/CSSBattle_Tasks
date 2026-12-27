@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<div class="horiz"></div>
+<div class="vert"></div>
+<style>
+  body {
+    margin: 0;
+    position: relative;
+    background: #DCE8E4;
+  }
+  div, ::before{
+    border-radius: 25px;
+    position: absolute;
+  }
+  .horiz, .horiz::before {
+    width: 220px;
+    height: 40px;
+    background: #D4AF89;
+  }
+  .horiz {
+    top: 90px;
+    left: 89.5px;
+    z-index: 1;
+  }
+  .horiz::before {
+    content: "";
+    top: 80px;
+  }
+  .vert, .vert::before {
+    background-color: #D4AF89;
+    height: 220px;
+    width: 40px;
+  }
+  .vert {
+    left: 140px;
+    top: 39.5px;
+    z-index: 2;
+    background-image: linear-gradient(
+      to bottom,
+      #5B2A86 0 130.5px,
+      transparent 130.5px 170.5px,
+      #5B2A86 170.5px 100%
+    );
+  }
+  .vert::before {
+    content: "";
+    left: 80px;
+    background-image: linear-gradient(
+      to bottom,
+      #5B2A86 0 50.5px,
+      transparent 50.5px 90.5px,
+      #5B2A86 90.5px 100%
+    );
+  }
+</style>

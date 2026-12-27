@@ -65,6 +65,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 24 — Daily Target**](2026/December/Dec.-24-2026.html) |  Use of Rotation and Box Shadows. | Positive and negative angles rotation | ✅ Logged|
 | [**Dec 25 — Daily Target**](2026/December/Dec.-25-2026.html) |  Aspect Ratio. Conic Gradient as background.  | Circles and Conic gradients. | ✅ Logged|
 | [**Dec 26 — Daily Target**](2026/December/Dec.-26-2026.html) |  Mirroring via Box Shadow. Rotation. Shared properties. Pseudoelements. | Box shadow and shared properties. | ✅ Logged|
+| [**Dec 27 — Daily Target**](2026/December/Dec.-27-2026.html) |  Z-index. linear Gradient as a background image. Pseudoelements. Grouped selectors. | Box shadow and shared properties. | ✅ Logged|
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
 
@@ -84,4 +85,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Box Shadows and Clipping. | ::before and ::after pseudoelements and inset clip paths| 1 
 | Beginner | Positioning: Relative, absolute and static | Box positioning vis-a-vis other boxes. | 1 
 | Beginner | Rotation | Positive and Negative angle rotation | 1 
+| Beginner | Z-index | Changing visuals of overlapping shapes and setting a layered containers. | 1 
+
 ---
