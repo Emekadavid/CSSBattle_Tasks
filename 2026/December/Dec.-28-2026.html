@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>   
+<style>
+  body {
+    background: #19262F;
+    margin: 0;
+    position: relative;
+    width: 400px;
+    height: 300px;
+  }
+  .central {
+    width: 52px;
+    height: 52px;
+    background: #F2FBCF;
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+  }
+  .left--central, .central::before, .central::after, .left--central::before, .left--central::after, .right--central, .right--central::before, .right--central::after, .edge--central, .edge--central::after, .top--central, .top--central::after {
+    background: #B5DF4D;
+    width: 36px;
+    height: 36px;
+    position: absolute;
+     border-radius: 50%;
+  } 
+  .central::before, .central::after {
+    content: "";
+    left: 8px;
+  }
+  .central::before {
+    top: -42px;
+  }
+  .central::after {
+    top: 58px;
+  }
+  .left--central {
+    top: 8px;
+    left: -42px;
+  }
+  .left--central::before, .left--central::after, .right--central::before, .right--central::after, .edge--central, .edge--central::after, .top--central, .top--central::after {
+    width: 20px;
+    height: 20px;
+    background: #6A9A3B;
+    left: 8px;
+  }
+  .left--central::before {
+    content: "";
+    top: -42px;
+  }
+  .left--central::after {
+    content: "";
+    top: 58px;
+  }
+  .right--central {
+    left: 58px;
+    top: 8px;
+  }
+  .right--central::before {
+    content: "";
+    top: -42px;
+  }
+  .right--central::after {
+    content: "";
+    top: 58px;
+  }
+  .edge--central {
+    left: -84px;
+    top: 16px;
+  }
+  .edge--central::after {
+    content: "";
+    left: 200px;
+  }
+  .top--central {
+    left: 16px;
+    top: -84px;
+  }
+  .top--central::after {
+    content: "";
+    top: 200px;
+    left: 0px;
+  }
+</style>
+
+</head>
+<body>
+    <div class="central">
+        <div class="left--central"></div>
+        <div class="right--central"></div>
+        <div class="edge--central"></div>
+        <div class="top--central"></div>
+    </div>
+</body>
+</html>
