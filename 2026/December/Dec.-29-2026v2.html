@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<div class="outer">
+  <div class="outer--inner"></div>
+</div>
+<div class="inner">
+    <div class="inner--inner"></div>
+</div>
+<div class="central">
+    <div class="central--inner"></div>
+</div>
+<style>
+    body {
+      position: relative;
+      background: #1D1436;
+      width: 400px;
+      height: 300px;
+    }
+    .outer {
+      width: 220px;
+      height: 220px;
+      background: #61E8C4;
+      position: relative;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .outer--inner {
+      width: 172px;
+      height: 172px;
+      position: absolute;
+      border-radius: 50%;
+      background: #1D1436;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    } 
+  .outer::after {
+    content: "";
+    position: absolute;
+    background: #1D1436;
+    width: 110px;
+    height: 110px;
+    top: 0;
+    left: 110px;
+  }
+    .inner {
+      width: 149px;
+      height: 149px;
+      background: #F7F4FF;
+      position: absolute;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .inner--inner {
+      width: 100px;
+      height: 100px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: #1D1436;
+      position: absolute;
+    }
+  .inner::after {
+    content: "";
+    position: absolute;
+    background: #1D1436;
+    width: 75px;
+    height: 74px;
+    top: 75px;
+    left: px;
+    border-radius: 0 0 0 100%;
+  }
+    .central {
+      width: 76px;
+      height: 76px;
+      position: absolute;
+      background: #CB6182;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  .central--inner {
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    background: #1D1436;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .central::after {
+    content: "";
+    position: absolute;
+    background: #1D1436;
+    width: 38px;
+    height: 38px;
+    top: 0;
+    left: 38px;
+    border-radius: 0 100% 0 0;
+  }
+  </style>

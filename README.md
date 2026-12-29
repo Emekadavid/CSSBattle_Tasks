@@ -67,6 +67,9 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 26 — Daily Target**](2026/December/Dec.-26-2026.html) |  Mirroring via Box Shadow. Rotation. Shared properties. Pseudoelements. | Box shadow and shared properties. | ✅ Logged|
 | [**Dec 27 — Daily Target**](2026/December/Dec.-27-2026.html) |  Z-index. linear Gradient as a background image. Pseudoelements. Grouped selectors. | Box shadow and shared properties. | ✅ Logged|
 | [**Dec 28 — Daily Target**](2026/December/Dec.-28-2026.html) |  The Cascade. Pseudoelements. Multiple selectors.  | The Cascade - how overlapping properties are resolved. | ✅ Logged|
+| [**Dec 29 — Daily Target-V1**](2026/December/Dec.-29-2026v1.html) | Version 1. Creative use of border-top-color, border-right-color etc to create a concentric circle along with border-radius. Then rotation.   | The border property with speficity. | ✅ Logged|
+| [**Dec 29 — Daily Target-V2**](2026/December/Dec.-29-2026v2.html) | Version 2. A little more edged bitwise diffed. We've been through all the properties before: transformation with translation for centering shapes. Absolute positioning pivoting on relative positioned parent. Border-radius circles. Pseudoelements. I love this last. | Centering shapes with transformation of translated dimensions. | ✅ Logged|
+
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
 
@@ -88,5 +91,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Rotation | Positive and Negative angle rotation | 1 
 | Beginner | Z-index | Changing visuals of overlapping shapes and setting a layered containers. | 1 
 | Beginner | The CSS Cascade | Illustrates how properties that overlap are resolved by the CSS engine. | 1 
-
+| Beginner | The Border property | Using specific border properties to create visual effects. | 1
+ 
 ---

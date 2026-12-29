@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<div class="outer"></div>
+  <div class="inner"></div>
+  <div class="central"></div>
+<style>
+    body {
+      position: relative;
+      background: #1D1436;
+      overflow: hidden;
+      width: 400px;
+      height: 300px;
+    }
+
+    .outer,
+    .inner,
+    .central {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: 50%;
+      translate: -50% -50%;
+    }
+
+    .outer {
+      width: 220px;
+      height: 220px;
+      border: 23px solid #61E8C4;
+      /* border-top-color sets the color of the top border; 
+      transparent removes that side of the border. */
+      border-top-color: transparent;
+      rotate: 45deg;
+    }
+
+    .inner {
+      width: 148px;
+      height: 148px;
+      border: 24px solid #F7F4FF;
+      border-right-color: transparent;
+      rotate: 135deg;
+    }
+
+    .central {
+      width: 76px;
+      height: 76px;
+      border: 24px solid #CB6182;
+      border-left-color: transparent;
+      rotate: 135deg;
+    }
+  </style>
