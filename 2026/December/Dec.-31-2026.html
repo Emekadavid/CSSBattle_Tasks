@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dec 31 2026</title>
+    
+<style>
+  body{
+    background: #FBE8E0;
+    margin: 0;
+  }
+  div {
+    width: 120px;
+    height: 119.7px;
+    border-radius: 50% 50% 50% 0;
+    position: absolute;
+  }
+  div::before {
+    content: "";
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+  }
+  .right {
+    left: 210px;
+    top: 90px;
+    background: #3B2C85;
+  }
+  .right::before {
+    background: #E0477D;
+    position: absolute;
+    left: 38px;
+    top: 38px;
+  }
+  .left{
+    left: 70px;
+    top: 90px;
+    background: #E0477D;
+    rotate: 180deg;
+  }
+  .left::before {
+    background: #3B2C85;
+    position: absolute;
+    left: 39px;
+    top: 39px;
+  }
+</style>
+
+</head>
+<body>
+    <div class="right"></div>
+<div class="left"></div>
+</body>
+</html>

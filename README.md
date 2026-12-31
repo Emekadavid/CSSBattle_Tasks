@@ -71,6 +71,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 29 — Daily Target-V2**](2026/December/Dec.-29-2026v2.html) | Version 2. A little more edged bitwise diffed. We've been through all the properties before: transformation with translation for centering shapes. Absolute positioning pivoting on relative positioned parent. Border-radius circles. Pseudoelements. I love this last. | Centering shapes with transformation of translated dimensions. | ✅ Logged|
 | [**Dec 30 — Daily Target-V1**](2026/December/Dec.-30-2026v1.html) | Version 1. At the cost of 1 extra nested div container, I used border-radius property to achieve the pie boundary between the square and the circle. The pie is called a quarter circle in the second quadrant. | Creating quarter circles. | ✅ Logged|
 | [**Dec 30 — Daily Target-V2**](2026/December/Dec.-30-2026v2.html) | Version 2. Keeping the tag count minimal but increasing the cost of processing. I used a conic gradient background here.  | Creating quarter circles. | ✅ Logged|
+| [**Dec 31 — Daily Target-V2**](2026/December/Dec.-31-2026v2.html) | Border radius property involving some of the parts and not all. | Border radius. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
@@ -93,6 +94,6 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Beginner | Rotation | Positive and Negative angle rotation | 1 
 | Beginner | Z-index | Changing visuals of overlapping shapes and setting a layered containers. | 1 
 | Beginner | The CSS Cascade | Illustrates how properties that overlap are resolved by the CSS engine. | 1 
-| Beginner | The Border property | Using specific border properties to create visual effects. | 1
+| Beginner | The Border radius | Using border radius on some of the parts of a rectangle or square. | 1
  
 ---
