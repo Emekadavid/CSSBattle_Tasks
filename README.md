@@ -71,7 +71,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | [**Dec 29 — Daily Target-V2**](2026/December/Dec.-29-2026v2.html) | Version 2. A little more edged bitwise diffed. We've been through all the properties before: transformation with translation for centering shapes. Absolute positioning pivoting on relative positioned parent. Border-radius circles. Pseudoelements. I love this last. | Centering shapes with transformation of translated dimensions. | ✅ Logged|
 | [**Dec 30 — Daily Target-V1**](2026/December/Dec.-30-2026v1.html) | Version 1. At the cost of 1 extra nested div container, I used border-radius property to achieve the pie boundary between the square and the circle. The pie is called a quarter circle in the second quadrant. | Creating quarter circles. | ✅ Logged|
 | [**Dec 30 — Daily Target-V2**](2026/December/Dec.-30-2026v2.html) | Version 2. Keeping the tag count minimal but increasing the cost of processing. I used a conic gradient background here.  | Creating quarter circles. | ✅ Logged|
-| [**Dec 31 — Daily Target-V2**](2026/December/Dec.-31-2026v2.html) | Border radius property involving some of the parts and not all. | Border radius. | ✅ Logged|
+| [**Dec 31 — Daily Target-V2**](2026/December/Dec.-31-2026.html) | Border radius property involving some of the parts and not all. | Border radius. | ✅ Logged|
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.
