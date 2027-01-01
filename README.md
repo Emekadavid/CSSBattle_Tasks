@@ -47,31 +47,55 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 
 ## 📅 Daily Target Log
 
-| Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Status |
+<details open>
+<summary><strong>2027</strong></summary>
+
+<details open>
+<summary><strong>January 2027</strong></summary>
+
+| Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Thumbnail |
 | :--- | :--- | :--- | :---: |
-| [**Dec 11 — Daily Target**](2026/December/Dec.-11-2026.html) | Selecting HTML elements, background property, Using margins for centering elements horizontally and doing overlaps, aspect ratio, using calc() for rotation and using sibling-index | Visual breakdown + clean vs. compact solution | ✅ Logged|
-| [**Dec 12 — Daily Target**](2026/December/Dec.-12-2026.html) | Nested elements with parent squares and margin centering, color contrasts, spacing and positioning, and flexbox centering | Compact solution with color contrasts | ✅ Logged|
-| [**Dec 13 — Daily Target**](2026/December/Dec.-13-2026.html) | Shape construction. Clipping. Rotation and transformation. Layering with Gradients. | Elliptical geometry and clipping. | ✅ Logged|
-| [**Dec 14 — Daily Target**](2026/December/Dec.-14-2026.html) | Absolute positioning. Nesting and percentage insets. Circle clipping. Layering and shared rules. | Shape geometry and clipping. Percentage based positioning. | ✅ Logged|
-| [**Dec 15 — Daily Target**](2026/December/Dec.-15-2026.html) | Transformation with translation and rotation. Creating a polygon clip-path for transparency. Radial gradient transparency. Visual shapes <div></div> versus positional shapes <i></i>| Transparency. Clipping. Mirroring. Positioning. | ✅ Logged |
-| [**Dec 16 — Daily Target**](2026/December/Dec.-16-2026.html) | Rotation along Y axis. Shared styling. Polygonal clip paths. Transformation through translation by absolute dimensions. | Positioning. Custom shapes. Translation. | ✅ Logged|
-| [**Dec 17 — Daily Target**](2026/December/Dec.-17-2026.html) |  Box shadows. Absolute and relative positioning.  | The primary skill learned here is using box shadows. | ✅ Logged|
-| [**Dec 18 — Daily Target**](2026/December/Dec.-18-2026.html) |  Creating hemispheres with Border Radius property. Translation and Rotation. Absolute versus Relative positioning.   | The primary skill learned here is creative use of Border Radius property. | ✅ Logged|
-| [**Dec 19 — Daily Target**](2026/December/Dec.-19-2026.html) |  Cutting out invisible regions using masking with linear gradients. Positioning children within relative parents. Using patterns or recipes. The CSS pseudoelement.   | The primary skill learned here is masking and using patterns. | ✅ Logged|
-| [**Dec 20 — Daily Target**](2026/December/Dec.-20-2026.html) |  Creative us of border-radius for curved edges and circular shapes. Polygonal clip path shapes.  | Circular shapes and edges. Clip paths. | ✅ Logged|
-| [**Dec 21 — Daily Target**](2026/December/Dec.-21-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also, simultaneous polygonal clipping.  | Pseudoelements and simultaneous polygons as clipped regions. | ✅ Logged|
-| [**Dec 22 — Daily Target**](2026/December/Dec.-22-2026.html) |  Use of Pseudoelements, absolute positioning and creating circles from a square shape with border-radius. Also using inset for path clipping.  | Pseudoelements and  clipped regions. | ✅ Logged|
-| [**Dec 23 — Daily Target**](2026/December/Dec.-23-2026.html) |  Use of Pseudoelements. Absolute positioning.| Pseudoelements and  positioning. | ✅ Logged|
-| [**Dec 24 — Daily Target**](2026/December/Dec.-24-2026.html) |  Use of Rotation and Box Shadows. | Positive and negative angles rotation | ✅ Logged|
-| [**Dec 25 — Daily Target**](2026/December/Dec.-25-2026.html) |  Aspect Ratio. Conic Gradient as background.  | Circles and Conic gradients. | ✅ Logged|
-| [**Dec 26 — Daily Target**](2026/December/Dec.-26-2026.html) |  Mirroring via Box Shadow. Rotation. Shared properties. Pseudoelements. | Box shadow and shared properties. | ✅ Logged|
-| [**Dec 27 — Daily Target**](2026/December/Dec.-27-2026.html) |  Z-index. linear Gradient as a background image. Pseudoelements. Grouped selectors. | Box shadow and shared properties. | ✅ Logged|
-| [**Dec 28 — Daily Target**](2026/December/Dec.-28-2026.html) |  The Cascade. Pseudoelements. Multiple selectors.  | The Cascade - how overlapping properties are resolved. | ✅ Logged|
-| [**Dec 29 — Daily Target-V1**](2026/December/Dec.-29-2026v1.html) | Version 1. Creative use of border-top-color, border-right-color etc to create a concentric circle along with border-radius. Then rotation.   | The border property with speficity. | ✅ Logged|
-| [**Dec 29 — Daily Target-V2**](2026/December/Dec.-29-2026v2.html) | Version 2. A little more edged bitwise diffed. We've been through all the properties before: transformation with translation for centering shapes. Absolute positioning pivoting on relative positioned parent. Border-radius circles. Pseudoelements. I love this last. | Centering shapes with transformation of translated dimensions. | ✅ Logged|
-| [**Dec 30 — Daily Target-V1**](2026/December/Dec.-30-2026v1.html) | Version 1. At the cost of 1 extra nested div container, I used border-radius property to achieve the pie boundary between the square and the circle. The pie is called a quarter circle in the second quadrant. | Creating quarter circles. | ✅ Logged|
-| [**Dec 30 — Daily Target-V2**](2026/December/Dec.-30-2026v2.html) | Version 2. Keeping the tag count minimal but increasing the cost of processing. I used a conic gradient background here.  | Creating quarter circles. | ✅ Logged|
-| [**Dec 31 — Daily Target-V2**](2026/December/Dec.-31-2026.html) | Border radius property involving some of the parts and not all. | Border radius. | ✅ Logged|
+| [**Jan 01 — Daily Target**](2027/January/Jan.-01-2027.html) | Using linear gradients as the background image to create a tiling opaque and transparent effect. | Linear gradients with background images. | <img src="assets/thumbnails/Jan.-01-2027.png" width="160" alt="Preview of January 1, 2027 daily target" /> |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>2026</strong></summary>
+
+<details open>
+<summary><strong>December 2026</strong></summary>
+
+| Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Thumbnail |
+| :--- | :--- | :--- | :---: |
+| [**Dec 11 — Daily Target**](2026/December/Dec.-11-2026.html) | Selecting HTML elements, background properties, using margins for horizontal centering and overlaps, aspect ratio, `calc()` for rotation, and `sibling-index()` | Visual breakdown and clean versus compact solution | <img src="assets/thumbnails/Dec.-11-2026.png" width="160" alt="Preview of December 11, 2026 daily target" /> |
+| [**Dec 12 — Daily Target**](2026/December/Dec.-12-2026.html) | Nested parent squares, margin centering, color contrasts, spacing, positioning, and flexbox centering | Compact solution with color contrasts | <img src="assets/thumbnails/Dec.-12-2026.png" width="160" alt="Preview of December 12, 2026 daily target" /> |
+| [**Dec 13 — Daily Target**](2026/December/Dec.-13-2026.html) | Shape construction, clipping, rotation, transformation, and gradient layering | Elliptical geometry and clipping | <img src="assets/thumbnails/Dec.-13-2026.png" width="160" alt="Preview of December 13, 2026 daily target" /> |
+| [**Dec 14 — Daily Target**](2026/December/Dec.-14-2026.html) | Absolute positioning, percentage insets, nested elements, circle clipping, and shared rules | Shape geometry, clipping, and percentage-based positioning | <img src="assets/thumbnails/Dec.-14-2026.png" width="160" alt="Preview of December 14, 2026 daily target" /> |
+| [**Dec 15 — Daily Target**](2026/December/Dec.-15-2026.html) | Translation and rotation, polygon clip paths, radial-gradient transparency, and visual `<div>` versus `<i>` shapes | Transparency, clipping, mirroring, and positioning | <img src="assets/thumbnails/Dec.-15-2026.png" width="160" alt="Preview of December 15, 2026 daily target" /> |
+| [**Dec 16 — Daily Target**](2026/December/Dec.-16-2026.html) | Y-axis rotation, shared styling, polygon clip paths, and translation through absolute dimensions | Positioning, custom shapes, and translation | <img src="assets/thumbnails/Dec.-16-2026.png" width="160" alt="Preview of December 16, 2026 daily target" /> |
+| [**Dec 17 — Daily Target**](2026/December/Dec.-17-2026.html) | Box shadows and absolute/relative positioning | Creative use of box shadows | <img src="assets/thumbnails/Dec.-17-2026.png" width="160" alt="Preview of December 17, 2026 daily target" /> |
+| [**Dec 18 — Daily Target**](2026/December/Dec.-18-2026.html) | Hemispheres using `border-radius`, translation, rotation, and absolute/relative positioning | Creative use of `border-radius` | <img src="assets/thumbnails/Dec.-18-2026.png" width="160" alt="Preview of December 18, 2026 daily target" /> |
+| [**Dec 19 — Daily Target**](2026/December/Dec.-19-2026.html) | Invisible regions with masking gradients, child positioning, patterns, and pseudo-elements | Masking and reusable patterns | <img src="assets/thumbnails/Dec.-19-2026.png" width="160" alt="Preview of December 19, 2026 daily target" /> |
+| [**Dec 20 — Daily Target**](2026/December/Dec.-20-2026.html) | Border radii for curved edges and circles, plus polygonal clip paths | Circular shapes, edges, and clip paths | <img src="assets/thumbnails/Dec.-20-2026.png" width="160" alt="Preview of December 20, 2026 daily target" /> |
+| [**Dec 21 — Daily Target**](2026/December/Dec.-21-2026.html) | Pseudo-elements, absolute positioning, circular shapes, and simultaneous polygon clipping | Pseudo-elements and simultaneous polygons | <img src="assets/thumbnails/Dec.-21-2026.png" width="160" alt="Preview of December 21, 2026 daily target" /> |
+| [**Dec 22 — Daily Target**](2026/December/Dec.-22-2026.html) | Pseudo-elements, absolute positioning, circular shapes, and inset clipping | Pseudo-elements and clipped regions | <img src="assets/thumbnails/Dec.-22-2026.png" width="160" alt="Preview of December 22, 2026 daily target" /> |
+| [**Dec 23 — Daily Target**](2026/December/Dec.-23-2026.html) | Pseudo-elements and absolute positioning | Pseudo-elements and positioning | <img src="assets/thumbnails/Dec.-23-2026.png" width="160" alt="Preview of December 23, 2026 daily target" /> |
+| [**Dec 24 — Daily Target**](2026/December/Dec.-24-2026.html) | Rotation and box shadows | Positive and negative rotation angles | <img src="assets/thumbnails/Dec.-24-2026.png" width="160" alt="Preview of December 24, 2026 daily target" /> |
+| [**Dec 25 — Daily Target**](2026/December/Dec.-25-2026.html) | Aspect ratio and conic-gradient backgrounds | Circles and conic gradients | <img src="assets/thumbnails/Dec.-25-2026.png" width="160" alt="Preview of December 25, 2026 daily target" /> |
+| [**Dec 26 — Daily Target**](2026/December/Dec.-26-2026.html) | Mirroring with box shadows, rotation, shared properties, and pseudo-elements | Box shadows and shared properties | <img src="assets/thumbnails/Dec.-26-2026.png" width="160" alt="Preview of December 26, 2026 daily target" /> |
+| [**Dec 27 — Daily Target**](2026/December/Dec.-27-2026.html) | Z-index, linear-gradient backgrounds, pseudo-elements, and grouped selectors | Gradient layering and pseudo-elements | <img src="assets/thumbnails/Dec.-27-2026.png" width="160" alt="Preview of December 27, 2026 daily target" /> |
+| [**Dec 28 — Daily Target**](2026/December/Dec.-28-2026.html) | The cascade, pseudo-elements, and overlapping selectors | Resolving overlapping CSS properties | <img src="assets/thumbnails/Dec.-28-2026.png" width="160" alt="Preview of December 28, 2026 daily target" /> |
+| [**Dec 29 — Daily Target V1**](2026/December/Dec.-29-2026v1.html) | Colored borders for concentric circles, `border-radius`, and rotation | Border properties and specificity | <img src="assets/thumbnails/Dec.-29-2026v1.png" width="160" alt="Preview of December 29, 2026 daily target version 1" /> |
+| [**Dec 29 — Daily Target V2**](2026/December/Dec.-29-2026v2.html) | Translated centering, absolute positioning, `border-radius`, and pseudo-elements | Centering with translated dimensions | <img src="assets/thumbnails/Dec.-29-2026v2.png" width="160" alt="Preview of December 29, 2026 daily target version 2" /> |
+| [**Dec 30 — Daily Target V1**](2026/December/Dec.-30-2026v1.html) | Nested container and `border-radius` for a quarter-circle boundary | Creating quarter-circle shapes | <img src="assets/thumbnails/Dec.-30-2026v1.png" width="160" alt="Preview of December 30, 2026 daily target version 1" /> |
+| [**Dec 30 — Daily Target V2**](2026/December/Dec.-30-2026v2.html) | Minimal tags and a conic-gradient background | Creating quarter-circle shapes | <img src="assets/thumbnails/Dec.-30-2026v2.png" width="160" alt="Preview of December 30, 2026 daily target version 2" /> |
+| [**Dec 31 — Daily Target**](2026/December/Dec.-31-2026.html) | Partial `border-radius` applied to a rectangle | Border-radius techniques | <img src="assets/thumbnails/Dec.-31-2026.png" width="160" alt="Preview of December 31, 2026 daily target" /> |
+
+</details>
+
+</details>
 
 
 > Tip: Update the table rows as each day's target is completed—linking each entry directly to its folder or solution file.

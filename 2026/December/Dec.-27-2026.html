@@ -34,21 +34,23 @@
     left: 140px;
     top: 39.5px;
     z-index: 2;
+    /* Main vertical bar: purple sections separated by a transparent gap. */
     background-image: linear-gradient(
       to bottom,
-      #5B2A86 0 130.5px,
-      transparent 130.5px 170.5px,
-      #5B2A86 170.5px 100%
+      #5B2A86 0 130.5px, /* Purple from 0 to 130.5px. */
+      transparent 130.5px 170.5px, /* No color (gap) from 130.5px to 170.5px. */
+      #5B2A86 170.5px 100% /* Purple again from 170.5px to the bottom. */
     );
   }
   .vert::before {
     content: "";
     left: 80px;
+    /* Offset branch: shorter purple sections with a transparent middle gap. */
     background-image: linear-gradient(
       to bottom,
-      #5B2A86 0 50.5px,
-      transparent 50.5px 90.5px,
-      #5B2A86 90.5px 100%
+      #5B2A86 0 50.5px, /* Purple from 0 to 50.5px. */
+      transparent 50.5px 90.5px, /* No color (gap) from 50.5px to 90.5px. */
+      #5B2A86 90.5px 100% /* Purple again from 90.5px to the bottom. */
     );
   }
 </style>
