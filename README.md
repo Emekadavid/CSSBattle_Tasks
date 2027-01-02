@@ -56,6 +56,7 @@ This repository is a daily record of my **CSSBattle** targets and how my CSS ski
 | Date / Target | Primary CSS Techniques Used | Skill Focus & Notes | Thumbnail |
 | :--- | :--- | :--- | :---: |
 | [**Jan 01 — Daily Target**](2027/January/Jan.-01-2027.html) | Using linear gradients as the background image to create a tiling opaque and transparent effect. | Linear gradients with background images. | <img src="assets/thumbnails/Jan.-01-2027.png" width="160" alt="Preview of January 1, 2027 daily target" /> |
+| [**Jan 02 — Daily Target**](2027/January/Jan.-02-2027.html) | Combination of border radius and linear gradient, with thicker borders to form an arch.  | Border. Border radius. | <img src="assets/thumbnails/Jan.-02-2027.png" width="160" alt="Preview of January 2, 2027 daily target" /> |
 
 </details>
 

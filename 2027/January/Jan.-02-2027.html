@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<div class="shape shape--green">
+  <div class="arch"></div>
+  <div class="end-cover"></div>
+  <div class="cap cap-left"></div>
+  <div class="cap cap-right"></div>
+</div>
+<div class="shape shape-yellow">
+  <div class="arch"></div>
+  <div class="end-cover"></div>
+  <div class="cap cap-left"></div>
+  <div class="cap cap-right"></div>
+</div>
+<style>
+  body {
+    margin: 0;
+    background: #171A1D;
+  }
+  .shape {
+    width: 155px;
+    height: 155px;
+    position: absolute;
+    top: 44px;
+  }
+  .shape--green {
+    left: 95px;
+    --shape-color: #16C4AC;
+  }
+  .shape-yellow {
+    left: 149px;
+    top: 100px;
+    --shape-color: #FFE14D;
+    transform: scaleY(-1);
+  }
+  .arch {
+    width: 155px;
+    height: 155px;
+    border: 40px solid var(--shape-color);
+    box-sizing: border-box;
+    border-radius: 99px 99px 0 0;
+    border-bottom: none;
+  }
+  .end-cover {
+    width: 155px;
+    height: 20px;
+    top: 135px;
+    position: absolute;
+    background:
+      linear-gradient(#171A1D, #171A1D) left / 40px 100% no-repeat,
+      linear-gradient(#171A1D, #171A1D) right / 40px 100% no-repeat;
+  }
+  .cap {
+    width: 40px;
+    height: 40px;
+    top: 116px;
+    position: absolute;
+    border-radius: 50%;
+    background: var(--shape-color)
+  }
+  .cap-right {
+    left: 115px;
+  }
+</style>
